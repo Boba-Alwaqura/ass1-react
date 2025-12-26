@@ -1,0 +1,13 @@
+
+body {
+  padding-top: 80px;
+}
+
+.page {
+  min-height: 100vh;          
+  display: flex;
+  flex-direction: column;
+  justify-content: center;    
+  align-items: center;        
+}
+
